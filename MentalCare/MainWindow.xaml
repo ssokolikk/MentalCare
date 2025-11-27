@@ -1,0 +1,24 @@
+﻿<Window x:Class="MentalCare.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="MentalCare" Height="500" Width="800"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid Background="LightBlue">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Меню -->
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Background="LightGray" Margin="10">
+            <Button Content="Дыхание" Click="BreathingButton_Click" Width="100" Height="30" Margin="5"/>
+            <Button Content="Настроение" Click="MoodButton_Click" Width="100" Height="30" Margin="5"/>
+            <Button Content="Напоминания" Click="NotificationsButton_Click" Width="100" Height="30" Margin="5"/>
+            <Button Content="Помощь" Click="EmergencyButton_Click" Width="100" Height="30" Margin="5"/>
+        </StackPanel>
+
+        <!-- Контент -->
+        <Frame x:Name="MainFrame" Grid.Row="1" NavigationUIVisibility="Hidden"/>
+    </Grid>
+</Window>
